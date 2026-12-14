@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <meta charset="utf-8" />
+
+  </head>
+
+
+  <body>
+
+    <main>
+
+      <h1>Interactive Robot</h1>
+
+      <p>
+        Click and drag the robot to explore it.
+        Choose a button to explore different parts of my identity.
+      </p>
+
+
+      <div>
+
+        <button onclick="changeMode('OAKLAND')">
+          Oakland
+        </button>
+
+        <button onclick="changeMode('MUSIC')">
+          Music
+        </button>
+
+        <button onclick="changeMode('GAMES')">
+          Games
+        </button>
+
+        <button onclick="changeMode('ENGINEERING')">
+          Engineering
+        </button>
+
+        <button onclick="changeMode('HOME')">
+          Home
+        </button>
+
+      </div>
+
+
+      <h2 id="identity-text">
+        HOME
+      </h2>
+
+    </main>
+
+
+    <script src="sketch.js"></script>
+
+  </body>
+
+</html>
